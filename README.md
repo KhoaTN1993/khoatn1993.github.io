@@ -21,7 +21,8 @@ your workout data stays on your phone.
 | [`/privacy.html`](https://khoatn1993.github.io/privacy.html) | [privacy.html](privacy.html) | Privacy policy, the one linked from the Play listing |
 | [`/terms.html`](https://khoatn1993.github.io/terms.html) | [terms.html](terms.html) | Terms of use |
 | [`/app`](https://khoatn1993.github.io/app) | [app/index.html](app/index.html) | Short link that redirects to the Google Play listing |
-| [`/app-ads.txt`](https://khoatn1993.github.io/app-ads.txt) | [app-ads.txt](app-ads.txt) | Authorized ad sellers for AdMob ([IAB app-ads.txt](https://iabtechlab.com/ads-txt/)) |
+| [`/app-ads.txt`](https://khoatn1993.github.io/app-ads.txt) | [app-ads.txt](app-ads.txt) | Authorized ad sellers for AdMob ([IAB app-ads.txt](https://iabtechlab.com/ads-txt/)), shared by GymFlow and Âm Lịch |
+| [`/amlich-privacy/`](https://khoatn1993.github.io/amlich-privacy/) | [amlich-privacy/index.html](amlich-privacy/index.html) | Privacy policy of **Âm Lịch** (`com.khoatn.amlich`), Vietnamese and English on one page, self-contained (no `style.css`). Moved here from the old `amlich-privacy` repo, same URL |
 
 Every page is in English and Vietnamese. On the landing page, the EN / VI switch picks the
 language. It starts from `?lang=vi`, then the visitor's last choice, then the browser language.
@@ -53,8 +54,10 @@ updates within a minute or two.
 
 Keep these URLs stable. The Play Console and AdMob point at them:
 
-- `privacy.html` is the privacy policy URL in the Play listing.
-- `app-ads.txt` must stay at the root of the developer website domain.
+- `privacy.html` is the privacy policy URL in GymFlow's Play listing.
+- `amlich-privacy/` is the privacy policy URL in Âm Lịch's Play listing and its Premium screen.
+- `app-ads.txt` must stay at the root of the developer website domain. Both apps list this
+  domain as their developer website.
 
 ## Contact
 
