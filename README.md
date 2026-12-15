@@ -23,6 +23,7 @@ your workout data stays on your phone.
 | [`/app`](https://khoatn1993.github.io/app) | [app/index.html](app/index.html) | Short link that redirects to the Google Play listing |
 | [`/app-ads.txt`](https://khoatn1993.github.io/app-ads.txt) | [app-ads.txt](app-ads.txt) | Authorized ad sellers for AdMob ([IAB app-ads.txt](https://iabtechlab.com/ads-txt/)), shared by GymFlow and Âm Lịch |
 | [`/amlich-privacy/`](https://khoatn1993.github.io/amlich-privacy/) | [amlich-privacy/index.html](amlich-privacy/index.html) | Privacy policy of **Âm Lịch** (`com.khoatn.amlich`), Vietnamese and English on one page, self-contained (no `style.css`). Moved here from the old `amlich-privacy` repo, same URL |
+| [`/dem-ngay-yeu/`](https://khoatn1993.github.io/dem-ngay-yeu/) | [dem-ngay-yeu/index.html](dem-ngay-yeu/index.html) | Privacy policy of **Đếm Ngày Yêu** (`com.khoatn.demngayyeu`), Vietnamese and English on one page, self-contained. Source: `docs/store/privacy/index.html` in the app repo |
 
 Every page is in English and Vietnamese. On the landing page, the EN / VI switch picks the
 language. It starts from `?lang=vi`, then the visitor's last choice, then the browser language.
