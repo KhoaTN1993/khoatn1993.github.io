@@ -116,7 +116,7 @@ a.nut:hover{filter:brightness(1.13)}
 .may{background:var(--w);padding:24px 24px 0;height:clamp(250px,25vw,320px);overflow:hidden}
 .may img{width:100%;border:6px solid #20161f;border-bottom:0;border-radius:22px 22px 0 0;filter:brightness(calc(var(--sang)*.4 + .6))}
 .ung .bien{align-self:stretch;margin:-18px -20px 14px;padding:10px 10px;min-height:66px;font-size:clamp(17px,1.45vw,20px);line-height:1.18}
-.phu{display:flex;gap:18px}
+.phu{display:flex;flex-wrap:wrap;gap:0 18px;white-space:nowrap}
 footer{background:var(--chan);color:#fff;padding:clamp(36px,4.6vw,66px) 0}
 footer .rong{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
 footer p{margin:8px 0 0}footer .nuts{margin:0}
@@ -142,6 +142,7 @@ footer .nut{width:100%}footer .nuts{width:100%}}
 /* Trăng: nhỏ hơn mặt trời, và không nằm sau chữ */
 @media(prefers-color-scheme:dark){.hero::before{width:min(24vw,330px);right:9vw;top:14px}}
 @media(prefers-color-scheme:dark) and (max-width:1000px){.hero::before{width:120px;right:18px;top:auto;bottom:400px;z-index:0}}
+@media(max-width:1480px){.hang{display:none}}
 </style>
 </head>
 <body>
