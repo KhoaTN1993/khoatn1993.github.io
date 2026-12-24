@@ -4,15 +4,187 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khoa Apps Studio</title>
-<meta name="description" content="Trang Khoa Apps Studio đã chuyển sang khoa-apps-studio.pages.dev.">
-<link rel="canonical" href="https://khoa-apps-studio.pages.dev/">
-<meta http-equiv="refresh" content="0; url=https://khoa-apps-studio.pages.dev/">
-<script>location.replace('https://khoa-apps-studio.pages.dev/' + location.hash);</script>
-<link rel="icon" type="image/png" href="img/apps/dem-tru-yeu.png">
-<style>body{margin:0;min-height:100vh;display:grid;place-content:center;padding:24px;text-align:center;background:#ffc534;color:#2a1533;font:17px/1.6 system-ui,sans-serif}a{color:inherit;font-weight:700}</style>
+<meta name="description" content="Khoa Apps Studio là nơi Trần Nguyên Khoa làm game và ứng dụng tại Việt Nam. Xem đầy đủ ở khoa-apps-studio.pages.dev.">
+<link rel="canonical" href="https://khoatn1993.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khoa Apps Studio">
+<meta property="og:description" content="Game và ứng dụng làm tại Việt Nam, có trên Google Play.">
+<meta property="og:image" content="https://khoatn1993.github.io/img/pho/og.jpg">
+<meta property="og:url" content="https://khoatn1993.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffc534" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b3b40" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="img/pho/nha.svg">
+<link rel="preload" href="fonts/bungee-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bungee-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+// Chọn ngôn ngữ trước khi trang hiện ra, để không bị nháy chữ
+(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}
+if(l!=='vi'&&l!=='en')l=/^vi/i.test(navigator.language||'vi')?'vi':'en';document.documentElement.lang=l})();
+</script>
+<style>
+@font-face{font-family:Bungee;src:url(fonts/bungee-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Bungee;src:url(fonts/bungee-vietnamese-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0309,U+0323,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0309,U+0323,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;src:url(fonts/be-vietnam-pro-latin-700-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;src:url(fonts/be-vietnam-pro-vietnamese-700-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0309,U+0323,U+1EA0-1EF9,U+20AB}
+/* Ban ngày */
+:root{color-scheme:light dark;--troi:#ffc534;--nang:#ffe08a;--ink:#2a1533;--phu:#5d4a66;--he:#d9c7b8;--nhua:#4a3d52;--khu1:#0b7a75;--khu1chu:#fff;--khu2:#ffd9cf;--the:#fffaf1;--vien:#2a1533;--kinh:#5b7f9e;--trong:#4b2f3f;--chan:#2a1533;--do:#d1261f;--xanh:#11683f;--sang:1}
+/* Cùng con phố đó, ban đêm */
+@media(prefers-color-scheme:dark){:root{--troi:#0b3b40;--nang:#f3ead0;--ink:#f6efe6;--phu:#c9bccb;--he:#5a5260;--nhua:#241b2b;--khu1:#06282c;--khu1chu:#f6efe6;--khu2:#3a1f33;--the:#1d2f35;--vien:#0a1416;--kinh:#ffe694;--trong:#ffb84d;--chan:#160d1c;--do:#d1332b;--xanh:#177a4c;--sang:.8}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+html[lang=vi] [lang=en],html[lang=en] [lang=vi]{display:none!important}
+body{margin:0;background:var(--troi);color:var(--ink);font:400 16.5px/1.6 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--do);outline-offset:3px;border-radius:4px}
+h1,h2,.bien,.ten{font-family:Bungee,"Be Vietnam Pro",sans-serif;font-weight:400;margin:0}
+.rong,.tren,.chu{width:min(1240px,100% - 36px);margin-inline:auto}
+.tren{display:flex;align-items:center;gap:26px;padding:16px 0}
+.ten{text-decoration:none;font-size:18px;line-height:1.1;margin-right:auto}
+.ngon{display:flex;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.ngon button{border:0;background:none;color:var(--ink);font:700 14px "Be Vietnam Pro",sans-serif;min-width:46px;height:40px;cursor:pointer}
+html[lang=vi] [data-set=vi],html[lang=en] [data-set=en]{background:var(--ink);color:var(--troi)}
+/* Con phố */
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:min(56vw,560px);aspect-ratio:1;border-radius:50%;background:var(--nang);right:5vw;top:0}
+.chu{position:relative;padding:clamp(18px,3.4vw,48px) 0 clamp(8px,1vw,14px)}
+h1{font-size:clamp(33px,4.9vw,62px);line-height:1.16;max-width:15em;text-wrap:balance}
+.chu p{text-wrap:pretty;margin:14px 0 0;max-width:37em;font-size:clamp(16px,1.35vw,18.5px)}
+.pho{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x proximity}
+.pho::-webkit-scrollbar{display:none}
+.day{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));align-items:end;min-width:1090px;max-width:1480px;margin-inline:auto;padding-top:26px}
+/* Hàng xóm đóng cửa, chỉ thấy trên màn rất rộng */
+.hang{position:absolute;bottom:0;width:25%;display:flex;align-items:flex-end}.trai{right:100%}.phai{left:100%}.hang span{flex:1}.hang i{display:block;height:calc(clamp(104px,9vw,138px) + 60px);background:repeating-linear-gradient(#0002 0 3px,#0000 3px 11px),var(--s)}
+.nha{position:relative;display:block;text-decoration:none;color:#fff;scroll-snap-align:start;transition:transform .2s}
+.nha:hover{transform:translateY(-6px)}
+.nha:focus-visible{outline-offset:-6px;z-index:3}
+.tang{display:block;width:100%;height:auto;filter:brightness(var(--sang))}
+.bien{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--b);color:#fff}
+.nha .bien{position:relative;height:50px;padding:2px 6px;text-wrap:balance;font-size:clamp(13px,1.08vw,17px);line-height:1.14;border-block:3px solid #0003}
+.mai{display:block;height:20px;position:relative;z-index:1;background:repeating-linear-gradient(90deg,var(--b) 0 20px,#fff 20px 40px);--m:radial-gradient(circle at 10px 10px,#000 9.6px,#0000 10px) 0 0/20px 20px,linear-gradient(#000 0 0) 0 0/100% 10px no-repeat;-webkit-mask:var(--m);mask:var(--m);filter:brightness(calc(var(--sang)*.3 + .7))}
+.cua{display:flex;align-items:flex-end;justify-content:center;height:clamp(104px,9vw,138px);margin-top:-10px;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--s) 0 13px,#0000 13px calc(100% - 13px),var(--s) calc(100% - 13px)),repeating-linear-gradient(90deg,#0002 0 3px,#0000 3px 9px),var(--trong)}
+.cua::after{content:"";position:absolute;inset:auto 0 0;height:5px;background:#0004}
+.nv{width:74%;margin-bottom:-14%}
+.xe{width:84%}.xe svg{display:block;width:100%}
+.ic{width:52%;border-radius:22%;margin-bottom:13%;box-shadow:0 5px 0 #0003}
+.bloc{width:52%;margin-bottom:10%;background:#fffdf6;color:#b3261e;text-align:center;border-radius:4px;overflow:hidden;box-shadow:0 5px 0 #0003}
+.bloc i{display:block;background:#b3261e;color:#fff;font:700 13px/1.75 "Be Vietnam Pro",sans-serif}
+.bloc b{display:block;font:400 clamp(34px,3.4vw,50px)/1.25 Bungee,sans-serif}
+.dien{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.75}
+.cot{position:absolute;z-index:2;bottom:0;width:9px;margin-left:-5px;height:78%;background:linear-gradient(90deg,#8b8390 60%,#5f5766 0);pointer-events:none}
+.cot::before{content:"";position:absolute;left:-19px;right:-19px;top:9px;height:6px;background:#5f5766;box-shadow:0 14px #5f5766}
+.cot::after{content:"";position:absolute;left:8px;top:44px;width:19px;height:27px;border:4px double #2a1533;border-radius:50%}
+.loe{position:absolute;z-index:3;width:62px;left:22.6%;top:15%;animation:bay 5s ease-in-out infinite alternate;pointer-events:none}
+@keyframes bay{to{transform:translate(18px,-16px) rotate(6deg)}}
+.duong{position:relative;height:108px;background:linear-gradient(var(--he) 0 14px,#0003 14px 19px,var(--nhua) 19px)}
+.duong::before{content:"";position:absolute;inset:70px 0 auto;height:6px;background:repeating-linear-gradient(90deg,#fff 0 46px,#0000 46px 92px);opacity:.85}
+.duong img{position:absolute;z-index:4;bottom:12px;left:0;width:118px;animation:phi 26s linear -9s infinite;will-change:transform}
+@keyframes phi{from{transform:translateX(-140px)}to{transform:translateX(calc(100vw + 20px))}}
+/* Lời giới thiệu và danh sách */
+h2{font-size:clamp(25px,2.9vw,38px);line-height:1.18}
+.chu .nut{margin-top:20px;background:var(--do);font-size:clamp(17px,1.4vw,19px);min-height:56px;padding:10px 24px}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:8px 18px;border-radius:8px;font-weight:700;line-height:1.25;text-decoration:none;color:#fff;transition:filter .15s}
+.nut svg{width:18px;height:18px;flex:none}
+a.nut:hover{filter:brightness(1.13)}
+.ds{background:var(--khu1);color:var(--khu1chu);padding:clamp(36px,4.6vw,66px) 0}
+.ds>.rong>p{margin:8px 0 22px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+li{display:flex;gap:14px;align-items:center;background:var(--the);color:var(--ink);border-radius:10px;padding:14px}
+li img{width:56px;height:56px;border-radius:13px;flex:none}
+li b{font-size:17px;line-height:1.3}
+li p{display:flex;flex-wrap:wrap;gap:0 16px;margin:0;font-size:15px;color:var(--phu)}
+li p a{padding:7px 0;text-underline-offset:3px}li p>span{padding:7px 0}
+footer{background:var(--chan);color:#fff;padding:26px 0}
+footer .rong{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+footer a{text-underline-offset:3px;padding:6px 0}
+@media(max-width:760px){
+.nha .bien{font-size:14.5px}
+.hero::before{width:300px;right:-70px;top:60px}
+.duong{height:92px}.duong::before{inset:58px 0 auto}.duong img{width:104px;animation-duration:15s;animation-delay:-5s}
+.chu .nut{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.duong img{left:18%}}
+@media(prefers-color-scheme:dark){.hero::before{width:min(24vw,330px);right:9vw;top:14px}}
+@media(prefers-color-scheme:dark) and (max-width:1000px){.hero::before{width:120px;right:18px;top:auto;bottom:400px;z-index:0}}
+@media(max-width:1480px){.hang{display:none}}
+</style>
 </head>
 <body>
-<!-- Chỉ trang chủ chuyển đi. app-ads.txt, các trang quyền riêng tư và /gymflow/ phải ở lại đây: Google Play và AdMob đang trỏ vào. -->
-<p>Khoa Apps Studio đã chuyển sang<br><a href="https://khoa-apps-studio.pages.dev/">khoa-apps-studio.pages.dev</a></p>
+<!-- Trang giới thiệu ngắn, trang đầy đủ ở https://khoa-apps-studio.pages.dev/
+     Đừng dời app-ads.txt, các trang quyền riêng tư và /gymflow/: Google Play và AdMob đang trỏ vào đây. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="t-ngoi" viewBox="0 0 160 190"><path d="M26 4h108l26 46H0z" fill="#c8492f"/><path d="M20 14q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0q6.0 7 12.0 0" fill="none" stroke="#8f2f1f" stroke-width="2.5"/><path d="M13 26q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0q5.6 7 11.2 0" fill="none" stroke="#8f2f1f" stroke-width="2.5"/><path d="M6 38q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0q5.7 7 11.4 0" fill="none" stroke="#8f2f1f" stroke-width="2.5"/><rect x="22" y="0" width="116" height="7" rx="3" fill="#8f2f1f"/><rect y="48" width="160" height="142" fill="var(--w)"/><rect x="148" y="48" width="12" height="142" fill="var(--s)"/><rect y="48" width="160" height="8" fill="#0003"/><rect x="63" y="78" width="34" height="60" fill="var(--kinh)"/><path d="M63 138l34-60v60z" fill="#fff" opacity=".18"/><path d="M80.0 78v60M63 102.0h34" stroke="var(--t)" stroke-width="3"/><rect x="51" y="78" width="11" height="60" fill="var(--t)"/><rect x="98" y="78" width="11" height="60" fill="var(--t)"/><path d="M52 84h9M99 84h9" stroke="var(--s)" stroke-width="2"/><path d="M52 91h9M99 91h9" stroke="var(--s)" stroke-width="2"/><path d="M52 98h9M99 98h9" stroke="var(--s)" stroke-width="2"/><path d="M52 105h9M99 105h9" stroke="var(--s)" stroke-width="2"/><path d="M52 112h9M99 112h9" stroke="var(--s)" stroke-width="2"/><circle cx="28" cy="137" r="8" fill="#2f8f4e"/><circle cx="38" cy="137" r="10" fill="#3fa95e"/><circle cx="50" cy="137" r="7" fill="#2f8f4e"/><circle cx="118" cy="137" r="9" fill="#3fa95e"/><circle cx="130" cy="137" r="8" fill="#2f8f4e"/><circle cx="36" cy="137" r="2.6" fill="#ff5a7a"/><circle cx="121" cy="137" r="2.6" fill="#ffd23c"/><circle cx="130" cy="137" r="2.6" fill="#ff5a7a"/><path d="M16 140v18M24 140v18M32 140v18M40 140v18M48 140v18M56 140v18M64 140v18M72 140v18M80 140v18M88 140v18M96 140v18M104 140v18M112 140v18M120 140v18M128 140v18M136 140v18M144 140v18" stroke="var(--t)" stroke-width="2.5"/><path d="M10 140h140" stroke="var(--t)" stroke-width="4"/><rect x="6" y="158" width="148" height="7" fill="var(--s)"/><rect x="0" y="165" width="160" height="5" fill="#0002"/></symbol>
+<symbol id="t-bon" viewBox="0 0 160 232"><path d="M92 36v18M128 36v18M88 44h44" stroke="#6b6470" stroke-width="4"/><rect x="82" y="8" width="56" height="30" rx="13" fill="#cfd6db"/><rect x="82" y="8" width="56" height="11" rx="5.5" fill="#f3f7f9"/><path d="M96 8v30M124 8v30" stroke="#98a3ab" stroke-width="2"/><path d="M10 40v14M34 40v14M58 40v14M6 40h58" stroke="var(--s)" stroke-width="4" fill="none"/><rect y="54" width="160" height="178" fill="var(--w)"/><rect x="148" y="54" width="12" height="178" fill="var(--s)"/><rect y="50" width="160" height="9" fill="var(--t)"/><rect x="28" y="76" width="28" height="40" fill="var(--kinh)"/><path d="M28 116l28-40v40z" fill="#fff" opacity=".18"/><path d="M42.0 76v40M28 92.0h28" stroke="var(--t)" stroke-width="3"/><rect x="16" y="76" width="11" height="40" fill="var(--t)"/><rect x="57" y="76" width="11" height="40" fill="var(--t)"/><path d="M17 82h9M58 82h9" stroke="var(--s)" stroke-width="2"/><path d="M17 89h9M58 89h9" stroke="var(--s)" stroke-width="2"/><path d="M17 96h9M58 96h9" stroke="var(--s)" stroke-width="2"/><path d="M17 103h9M58 103h9" stroke="var(--s)" stroke-width="2"/><path d="M17 110h9M58 110h9" stroke="var(--s)" stroke-width="2"/><rect x="100" y="76" width="28" height="40" fill="var(--kinh)"/><path d="M100 116l28-40v40z" fill="#fff" opacity=".18"/><path d="M114.0 76v40M100 92.0h28" stroke="var(--t)" stroke-width="3"/><rect x="88" y="76" width="11" height="40" fill="var(--t)"/><rect x="129" y="76" width="11" height="40" fill="var(--t)"/><path d="M89 82h9M130 82h9" stroke="var(--s)" stroke-width="2"/><path d="M89 89h9M130 89h9" stroke="var(--s)" stroke-width="2"/><path d="M89 96h9M130 96h9" stroke="var(--s)" stroke-width="2"/><path d="M89 103h9M130 103h9" stroke="var(--s)" stroke-width="2"/><path d="M89 110h9M130 110h9" stroke="var(--s)" stroke-width="2"/><rect y="130" width="160" height="6" fill="var(--s)"/><rect x="63" y="146" width="34" height="42" fill="var(--kinh)"/><path d="M63 188l34-42v42z" fill="#fff" opacity=".18"/><path d="M80.0 146v42M63 162.8h34" stroke="var(--t)" stroke-width="3"/><rect x="51" y="146" width="11" height="42" fill="var(--t)"/><rect x="98" y="146" width="11" height="42" fill="var(--t)"/><path d="M52 152h9M99 152h9" stroke="var(--s)" stroke-width="2"/><path d="M52 159h9M99 159h9" stroke="var(--s)" stroke-width="2"/><path d="M52 166h9M99 166h9" stroke="var(--s)" stroke-width="2"/><path d="M52 173h9M99 173h9" stroke="var(--s)" stroke-width="2"/><path d="M52 180h9M99 180h9" stroke="var(--s)" stroke-width="2"/><rect x="118" y="146" width="30" height="20" rx="2" fill="#f4f1ea"/><circle cx="129" cy="156" r="7" fill="#c9c4bd"/><circle cx="28" cy="185" r="8" fill="#2f8f4e"/><circle cx="38" cy="185" r="10" fill="#3fa95e"/><circle cx="50" cy="185" r="7" fill="#2f8f4e"/><circle cx="118" cy="185" r="9" fill="#3fa95e"/><circle cx="130" cy="185" r="8" fill="#2f8f4e"/><circle cx="36" cy="185" r="2.6" fill="#ff5a7a"/><circle cx="121" cy="185" r="2.6" fill="#ffd23c"/><circle cx="130" cy="185" r="2.6" fill="#ff5a7a"/><path d="M16 188v18M24 188v18M32 188v18M40 188v18M48 188v18M56 188v18M64 188v18M72 188v18M80 188v18M88 188v18M96 188v18M104 188v18M112 188v18M120 188v18M128 188v18M136 188v18M144 188v18" stroke="var(--t)" stroke-width="2.5"/><path d="M10 188h140" stroke="var(--t)" stroke-width="4"/><rect x="6" y="206" width="148" height="7" fill="var(--s)"/><rect x="0" y="213" width="160" height="5" fill="#0002"/></symbol>
+<symbol id="t-cong" viewBox="0 0 160 206"><path d="M0 206V44h28V28h20C50 6 110 6 112 28h20v16h28v162z" fill="var(--w)"/><path d="M148 44h12v162h-12z" fill="var(--s)"/><path d="M0 46h28V30h20C52 8 108 8 112 30h20v16h28" fill="none" stroke="var(--t)" stroke-width="6"/><circle cx="80" cy="38" r="10" fill="var(--t)"/><circle cx="80" cy="38" r="5" fill="var(--s)"/><rect x="28" y="80" width="28" height="56" fill="var(--kinh)"/><path d="M28 136l28-56v56z" fill="#fff" opacity=".18"/><path d="M42.0 80v56M28 102.4h28" stroke="var(--t)" stroke-width="3"/><rect x="16" y="80" width="11" height="56" fill="var(--t)"/><rect x="57" y="80" width="11" height="56" fill="var(--t)"/><path d="M17 86h9M58 86h9" stroke="var(--s)" stroke-width="2"/><path d="M17 93h9M58 93h9" stroke="var(--s)" stroke-width="2"/><path d="M17 100h9M58 100h9" stroke="var(--s)" stroke-width="2"/><path d="M17 107h9M58 107h9" stroke="var(--s)" stroke-width="2"/><path d="M17 114h9M58 114h9" stroke="var(--s)" stroke-width="2"/><rect x="100" y="80" width="28" height="56" fill="var(--kinh)"/><path d="M100 136l28-56v56z" fill="#fff" opacity=".18"/><path d="M114.0 80v56M100 102.4h28" stroke="var(--t)" stroke-width="3"/><rect x="88" y="80" width="11" height="56" fill="var(--t)"/><rect x="129" y="80" width="11" height="56" fill="var(--t)"/><path d="M89 86h9M130 86h9" stroke="var(--s)" stroke-width="2"/><path d="M89 93h9M130 93h9" stroke="var(--s)" stroke-width="2"/><path d="M89 100h9M130 100h9" stroke="var(--s)" stroke-width="2"/><path d="M89 107h9M130 107h9" stroke="var(--s)" stroke-width="2"/><path d="M89 114h9M130 114h9" stroke="var(--s)" stroke-width="2"/><circle cx="28" cy="149" r="8" fill="#2f8f4e"/><circle cx="38" cy="149" r="10" fill="#3fa95e"/><circle cx="50" cy="149" r="7" fill="#2f8f4e"/><circle cx="118" cy="149" r="9" fill="#3fa95e"/><circle cx="130" cy="149" r="8" fill="#2f8f4e"/><circle cx="36" cy="149" r="2.6" fill="#ff5a7a"/><circle cx="121" cy="149" r="2.6" fill="#ffd23c"/><circle cx="130" cy="149" r="2.6" fill="#ff5a7a"/><path d="M16 152v18M24 152v18M32 152v18M40 152v18M48 152v18M56 152v18M64 152v18M72 152v18M80 152v18M88 152v18M96 152v18M104 152v18M112 152v18M120 152v18M128 152v18M136 152v18M144 152v18" stroke="var(--t)" stroke-width="2.5"/><path d="M10 152h140" stroke="var(--t)" stroke-width="4"/><rect x="6" y="170" width="148" height="7" fill="var(--s)"/><rect x="0" y="177" width="160" height="5" fill="#0002"/></symbol>
+<symbol id="t-phoi" viewBox="0 0 160 262"><path d="M16 14v34M144 10v38" stroke="#6b6470" stroke-width="4"/><path d="M16 16q64 14 128-4" fill="none" stroke="#6b6470" stroke-width="2"/><path d="M34 20l22 2-1 20H33z" fill="#fff"/><path d="M64 22l6 0 3 5 3-5 7 0 5 7-5 3v13H69V32l-6-3z" fill="#e2392f"/><path d="M98 21h20l2 24h-7l-4-15-3 15h-8z" fill="#2f6db5"/><rect y="48" width="160" height="214" fill="var(--w)"/><rect x="148" y="48" width="12" height="214" fill="var(--s)"/><rect y="44" width="160" height="8" fill="var(--t)"/><rect x="28" y="64" width="28" height="38" fill="var(--kinh)"/><path d="M28 102l28-38v38z" fill="#fff" opacity=".18"/><path d="M42.0 64v38M28 79.2h28" stroke="var(--t)" stroke-width="3"/><rect x="16" y="64" width="11" height="38" fill="var(--t)"/><rect x="57" y="64" width="11" height="38" fill="var(--t)"/><path d="M17 70h9M58 70h9" stroke="var(--s)" stroke-width="2"/><path d="M17 77h9M58 77h9" stroke="var(--s)" stroke-width="2"/><path d="M17 84h9M58 84h9" stroke="var(--s)" stroke-width="2"/><path d="M17 91h9M58 91h9" stroke="var(--s)" stroke-width="2"/><path d="M17 98h9M58 98h9" stroke="var(--s)" stroke-width="2"/><rect x="100" y="64" width="28" height="38" fill="var(--kinh)"/><path d="M100 102l28-38v38z" fill="#fff" opacity=".18"/><path d="M114.0 64v38M100 79.2h28" stroke="var(--t)" stroke-width="3"/><rect x="88" y="64" width="11" height="38" fill="var(--t)"/><rect x="129" y="64" width="11" height="38" fill="var(--t)"/><path d="M89 70h9M130 70h9" stroke="var(--s)" stroke-width="2"/><path d="M89 77h9M130 77h9" stroke="var(--s)" stroke-width="2"/><path d="M89 84h9M130 84h9" stroke="var(--s)" stroke-width="2"/><path d="M89 91h9M130 91h9" stroke="var(--s)" stroke-width="2"/><path d="M89 98h9M130 98h9" stroke="var(--s)" stroke-width="2"/><path d="M16 112v18M24 112v18M32 112v18M40 112v18M48 112v18M56 112v18M64 112v18M72 112v18M80 112v18M88 112v18M96 112v18M104 112v18M112 112v18M120 112v18M128 112v18M136 112v18M144 112v18" stroke="var(--t)" stroke-width="2.5"/><path d="M10 112h140" stroke="var(--t)" stroke-width="4"/><rect x="6" y="130" width="148" height="7" fill="var(--s)"/><rect x="0" y="137" width="160" height="5" fill="#0002"/><rect x="63" y="154" width="34" height="48" fill="var(--kinh)"/><path d="M63 202l34-48v48z" fill="#fff" opacity=".18"/><path d="M80.0 154v48M63 173.2h34" stroke="var(--t)" stroke-width="3"/><rect x="51" y="154" width="11" height="48" fill="var(--t)"/><rect x="98" y="154" width="11" height="48" fill="var(--t)"/><path d="M52 160h9M99 160h9" stroke="var(--s)" stroke-width="2"/><path d="M52 167h9M99 167h9" stroke="var(--s)" stroke-width="2"/><path d="M52 174h9M99 174h9" stroke="var(--s)" stroke-width="2"/><path d="M52 181h9M99 181h9" stroke="var(--s)" stroke-width="2"/><path d="M52 188h9M99 188h9" stroke="var(--s)" stroke-width="2"/><rect x="12" y="160" width="30" height="20" rx="2" fill="#f4f1ea"/><circle cx="23" cy="170" r="7" fill="#c9c4bd"/><circle cx="28" cy="209" r="8" fill="#2f8f4e"/><circle cx="38" cy="209" r="10" fill="#3fa95e"/><circle cx="50" cy="209" r="7" fill="#2f8f4e"/><circle cx="118" cy="209" r="9" fill="#3fa95e"/><circle cx="130" cy="209" r="8" fill="#2f8f4e"/><circle cx="36" cy="209" r="2.6" fill="#ff5a7a"/><circle cx="121" cy="209" r="2.6" fill="#ffd23c"/><circle cx="130" cy="209" r="2.6" fill="#ff5a7a"/><path d="M16 212v18M24 212v18M32 212v18M40 212v18M48 212v18M56 212v18M64 212v18M72 212v18M80 212v18M88 212v18M96 212v18M104 212v18M112 212v18M120 212v18M128 212v18M136 212v18M144 212v18" stroke="var(--t)" stroke-width="2.5"/><path d="M10 212h140" stroke="var(--t)" stroke-width="4"/><rect x="6" y="230" width="148" height="7" fill="var(--s)"/><rect x="0" y="237" width="160" height="5" fill="#0002"/></symbol>
+</svg>
+
+<header class="tren">
+  <a class="ten" href="https://khoa-apps-studio.pages.dev/">Khoa Apps Studio</a>
+  <div class="ngon" role="group" aria-label="Ngôn ngữ / Language"><button type="button" data-set="vi">VI</button><button type="button" data-set="en">EN</button></div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="chu">
+      <h1><span lang="vi">Game và ứng dụng làm tại Việt Nam</span><span lang="en">Games and apps made in Vietnam</span></h1>
+      <p><span lang="vi">Mình là Trần Nguyên Khoa, một mình làm Khoa Apps Studio: game từ truyền thuyết và phố xá Việt Nam, cùng vài ứng dụng nhỏ cho hằng ngày. Ảnh, giới thiệu từng cái và chỗ tải đều ở trang mới.</span><span lang="en">I’m Trần Nguyên Khoa, the one person behind Khoa Apps Studio: games drawn from Vietnamese legends and streets, plus a few small everyday apps. Pictures, details and downloads are on the new site.</span></p>
+      <a class="nut" href="https://khoa-apps-studio.pages.dev/"><span lang="vi">Ghé trang Khoa Apps Studio</span><span lang="en">Visit Khoa Apps Studio</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M8 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+    </div>
+    <div class="pho" tabindex="0" role="region" aria-label="Dãy phố / The street"><div class="day">
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#dem-tru-yeu" style="--w:#8d5bb0;--s:#6d4290;--t:#ffd36b;--b:#a3262e"><svg class="tang" viewBox="0 0 160 190" aria-hidden="true"><use href="#t-ngoi"/></svg><b class="bien"><span lang="vi">Đêm Trừ Yêu</span><span lang="en">Demon Night</span></b><span class="mai"></span><span class="cua"><img class="ic" src="img/apps/dem-tru-yeu.png" width="72" height="72" alt=""></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#dao-den-long" style="--w:#2fa79b;--s:#1f857b;--t:#fff1c9;--b:#c4302b"><svg class="tang" viewBox="0 0 160 232" aria-hidden="true"><use href="#t-bon"/></svg><b class="bien"><span lang="vi">Đảo Đèn Lồng</span><span lang="en">Lantern Isles</span></b><span class="mai"></span><span class="cua"><img class="nv" src="img/pho/nv-ha.webp" width="260" height="340" alt=""></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#shipper-oi" style="--w:#f7a65a;--s:#dd8238;--t:#fff6e0;--b:#1f6fb5"><svg class="tang" viewBox="0 0 160 206" aria-hidden="true"><use href="#t-cong"/></svg><b class="bien"><span lang="vi">Shipper Ơi!</span><span lang="en">Saigon Rider</span></b><span class="mai"></span><span class="cua"><span class="xe"><svg viewBox="0 0 150 110" aria-hidden="true"><ellipse cx="78" cy="103" rx="62" ry="5" fill="#0004"/><g stroke="#2a1533" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="22" width="46" height="40" rx="5" fill="#ff8a1f"/><path d="M10 34h46" fill="none"/><path d="M30 70h38l10 12h20l10-42h10l8 26-6 24H44c-12 0-20-8-14-20z" fill="#e2392f"/><path d="M40 62h38l-4 9H36z" fill="#2a1533"/><path d="M108 40l-4-14h14" fill="none" stroke-width="5"/><circle cx="42" cy="88" r="14" fill="#4a3b52"/><circle cx="118" cy="88" r="14" fill="#4a3b52"/><circle cx="121" cy="46" r="5" fill="#fff3b0"/></g><circle cx="42" cy="88" r="5" fill="#e9e2ee"/><circle cx="118" cy="88" r="5" fill="#e9e2ee"/><text x="33" y="55" text-anchor="middle" font-family="Bungee,sans-serif" font-size="20" fill="#fff">S</text></svg></span></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#tiem-may-meo" style="--w:#f59ab5;--s:#dc7796;--t:#fff;--b:#b8336a"><svg class="tang" viewBox="0 0 160 262" aria-hidden="true"><use href="#t-phoi"/></svg><b class="bien"><span lang="vi">Tiệm May Mèo</span><span lang="en">Cat Tailor Shop</span></b><span class="mai"></span><span class="cua"><img class="nv" src="img/pho/nv-meo.webp" width="264" height="300" alt=""></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#am-lich" style="--w:#e8dcc0;--s:#cbbb97;--t:#8f2f22;--b:#b3261e"><svg class="tang" viewBox="0 0 160 232" aria-hidden="true"><use href="#t-bon"/></svg><b class="bien"><span lang="vi">Âm Lịch</span><span lang="en">Lunar Calendar</span></b><span class="mai"></span><span class="cua"><span class="bloc" id="bloc"><i>–</i><b>–</b></span></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#nhac-han" style="--w:#79b7e3;--s:#5798c8;--t:#fff;--b:#1f5fae"><svg class="tang" viewBox="0 0 160 206" aria-hidden="true"><use href="#t-cong"/></svg><b class="bien"><span lang="vi">Nhắc Hạn Giấy Tờ</span><span lang="en">Expiry Reminder</span></b><span class="mai"></span><span class="cua"><img class="ic" src="img/apps/nhac-han-giay-to.png" width="72" height="72" alt=""></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#dem-ngay-yeu" style="--w:#f4b6a6;--s:#dd9584;--t:#fff;--b:#cf2a5d"><svg class="tang" viewBox="0 0 160 190" aria-hidden="true"><use href="#t-ngoi"/></svg><b class="bien"><span lang="vi">Đếm Ngày Yêu</span><span lang="en">Love Day Counter</span></b><span class="mai"></span><span class="cua"><img class="ic" src="img/apps/dem-ngay-yeu.png" width="72" height="72" alt=""></span></a>
+      <a class="nha" href="https://khoa-apps-studio.pages.dev/#gymflow" style="--w:#9ac46a;--s:#7aa54b;--t:#f7ffe2;--b:#23262b"><svg class="tang" viewBox="0 0 160 262" aria-hidden="true"><use href="#t-phoi"/></svg><b class="bien"><span lang="vi">GymFlow</span><span lang="en">GymFlow</span></b><span class="mai"></span><span class="cua"><img class="ic" src="img/apps/gymflow.png" width="72" height="72" alt=""></span></a>
+      <svg class="dien" viewBox="0 0 1280 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92Q160 132 320 96Q640 176 960 96Q1120 140 1280 100M0 104Q160 152 320 108Q640 200 960 108Q1120 158 1280 112M0 116Q160 160 320 120Q640 188 960 120Q1120 150 1280 124" fill="none" stroke="#2a1533" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      <div class="hang trai" aria-hidden="true"><span style="--w:#e9b04a;--s:#d0952f;--t:#fff3d0"><svg class="tang" viewBox="0 0 160 206"><use href="#t-cong"/></svg><i></i></span><span style="--w:#e7a13c;--s:#cc8527;--t:#fff3d0"><svg class="tang" viewBox="0 0 160 262"><use href="#t-phoi"/></svg><i></i></span></div><div class="hang phai" aria-hidden="true"><span style="--w:#e7a13c;--s:#cc8527;--t:#fff3d0"><svg class="tang" viewBox="0 0 160 206"><use href="#t-cong"/></svg><i></i></span><span style="--w:#e9b04a;--s:#d0952f;--t:#fff3d0"><svg class="tang" viewBox="0 0 160 232"><use href="#t-bon"/></svg><i></i></span></div><i class="cot" style="left:25%"></i><i class="cot" style="left:75%"></i>
+      <img class="loe" src="img/pho/nv-lap-loe.webp" width="137" height="160" alt="">
+    </div></div>
+    <div class="duong"><img src="img/pho/nv-giong.webp" width="303" height="300" alt=""></div>
+  </section>
+
+  <section class="ds"><div class="rong">
+    <h2><span lang="vi">Tải và quyền riêng tư</span><span lang="en">Downloads and privacy</span></h2>
+    <p><span lang="vi">Link nhanh cho từng game và ứng dụng.</span><span lang="en">Quick links for each game and app.</span></p>
+    <ul>
+      <li><img src="img/apps/dem-tru-yeu.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Đêm Trừ Yêu</span><span lang="en">Demon Night</span></b><p><a href="https://play.google.com/store/apps/details?id=com.khoatn.demtruyeu">Google Play</a><a href="dem-tru-yeu/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/dao-den-long.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Đảo Đèn Lồng</span><span lang="en">Lantern Isles</span></b><p><a href="https://play.google.com/store/apps/details?id=com.khoatn.daodenlong">Google Play</a><a href="dao-den-long/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/shipper-oi.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Shipper Ơi!</span><span lang="en">Saigon Rider</span></b><p><a href="https://play.google.com/store/apps/details?id=com.khoatn.shipperoi">Google Play</a><a href="shipper-oi/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/tiem-may-meo.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Tiệm May Mèo</span><span lang="en">Cat Tailor Shop</span></b><p><span><span lang="vi">Google Play sắp có</span><span lang="en">Google Play coming soon</span></span><a href="tiem-may-meo/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/amlich.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Âm Lịch</span><span lang="en">Lunar Calendar</span></b><p><a href="https://play.google.com/store/apps/details?id=com.khoatn.amlich">Google Play</a><a href="amlich-privacy/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/nhac-han-giay-to.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Nhắc Hạn Giấy Tờ</span><span lang="en">Expiry Reminder</span></b><p><a href="https://play.google.com/store/apps/details?id=com.khoatn.nhachan">Google Play</a><a href="nhac-han-giay-to/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/dem-ngay-yeu.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">Đếm Ngày Yêu</span><span lang="en">Love Day Counter</span></b><p><a href="https://play.google.com/store/apps/details?id=com.khoatn.demngayyeu">Google Play</a><a href="dem-ngay-yeu/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+      <li><img src="img/apps/gymflow.png" width="56" height="56" loading="lazy" alt=""><div><b><span lang="vi">GymFlow</span><span lang="en">GymFlow</span></b><p><a href="https://play.google.com/store/apps/details?id=com.fitness.personal">Google Play</a><a href="gymflow/"><span lang="vi">Giới thiệu</span><span lang="en">About</span></a><a href="privacy.html"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a></p></div></li>
+    </ul>
+  </div></section>
+</main>
+
+<footer><div class="rong"><span><span lang="vi">Liên hệ</span><span lang="en">Contact</span>: <a href="mailto:khoatn1993@gmail.com">khoatn1993@gmail.com</a></span><a href="https://khoa-apps-studio.pages.dev/">khoa-apps-studio.pages.dev</a></div></footer>
+
+<script>
+(function () {
+  var goc = document.documentElement, nut = document.querySelectorAll('[data-set]');
+  function chon(l) {
+    goc.lang = l;
+    nut.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)); });
+    var o = document.getElementById('bloc'), d = new Date();
+    o.firstChild.textContent = l === 'vi' ? 'Tháng ' + (d.getMonth() + 1) : d.toLocaleDateString('en-US', { month: 'long' });
+    o.lastChild.textContent = d.getDate();
+  }
+  nut.forEach(function (b) {
+    b.addEventListener('click', function () {
+      chon(b.dataset.set);
+      try { localStorage.setItem('lang', b.dataset.set); } catch (e) {}
+    });
+  });
+  chon(goc.lang);
+})();
+</script>
 </body>
 </html>

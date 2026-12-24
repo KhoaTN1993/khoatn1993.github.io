@@ -1,5 +1,5 @@
 // Chạy: node --test
-// Trang chủ chỉ chuyển người xem sang Cloudflare. Các trang Google Play và AdMob đang dùng phải còn nguyên.
+// Trang chủ giới thiệu ngắn và dẫn sang trang ở Cloudflare. Các trang Google Play và AdMob đang dùng phải còn nguyên.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
@@ -10,11 +10,18 @@ const doc = (f) => readFileSync(GOC + f, 'utf8');
 const MOI = 'https://khoa-apps-studio.pages.dev/';
 const TRANG = ['amlich-privacy', 'app', 'dao-den-long', 'dem-ngay-yeu', 'dem-tru-yeu', 'giu-coc', 'gymflow', 'nhac-han-giay-to', 'shipper-oi', 'tiem-may-meo'].map((t) => `${t}/index.html`);
 
-test('trang chủ chuyển sang địa chỉ mới, có cả link để bấm', () => {
+test('trang chủ giới thiệu ngắn, có link sang trang mới và không tự chuyển đi', () => {
   const h = doc('index.html');
-  assert.ok(h.includes(`content="0; url=${MOI}"`));
-  assert.ok(h.includes(`rel="canonical" href="${MOI}"`));
-  assert.ok(h.includes(`<a href="${MOI}">`));
+  assert.ok(h.includes(`<a class="nut" href="${MOI}">`));
+  assert.ok(!/http-equiv="refresh"|location\.(replace|href)/.test(h));
+  const vi = [...h.matchAll(/<span lang="vi">([^<]+)</g)], en = [...h.matchAll(/<span lang="en">([^<]+)</g)];
+  assert.ok(vi.length > 10 && vi.length === en.length);
+});
+
+test('trang chủ có link tới trang quyền riêng tư của từng app', () => {
+  const h = doc('index.html');
+  for (const t of ['amlich-privacy/', 'dao-den-long/', 'dem-ngay-yeu/', 'dem-tru-yeu/', 'nhac-han-giay-to/', 'privacy.html', 'shipper-oi/', 'tiem-may-meo/', 'gymflow/'])
+    assert.ok(h.includes(`href="${t}"`), `thiếu link ${t}`);
 });
 
 test('app-ads.txt cho AdMob còn nguyên', () => {
