@@ -55,7 +55,7 @@ html[lang=vi] [data-set=vi],html[lang=en] [data-set=en]{background:var(--ink);co
 .hero::before{content:"";position:absolute;width:min(56vw,560px);aspect-ratio:1;border-radius:50%;background:var(--nang);right:5vw;top:0}
 .chu{position:relative;padding:clamp(18px,3.4vw,48px) 0 clamp(8px,1vw,14px)}
 h1{font-size:clamp(33px,4.9vw,62px);line-height:1.16;max-width:15em;text-wrap:balance}
-.chu p{margin:14px 0 0;max-width:37em;font-size:clamp(16px,1.35vw,18.5px)}
+.chu p{text-wrap:pretty;margin:14px 0 0;max-width:37em;font-size:clamp(16px,1.35vw,18.5px)}
 .pho{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x proximity}
 .pho::-webkit-scrollbar{display:none}
 .day{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));align-items:end;min-width:1090px;max-width:1480px;margin-inline:auto;padding-top:26px}
@@ -101,7 +101,7 @@ h2{font-size:clamp(27px,3.4vw,44px);line-height:1.18}
 .o a{display:block;border:4px solid #fff;border-radius:3px;overflow:hidden}
 .o img{width:100%;transition:transform .25s}.o a:hover img{transform:scale(1.06)}
 .loi{padding:18px 20px 16px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
-.loi p{margin:0 0 16px}
+.loi p{margin:0 0 16px;text-wrap:pretty}
 .loi .loai{font-weight:700;margin:0 0 4px}
 .nuts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
 .nut{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:8px 18px;border-radius:8px;font-weight:700;line-height:1.25;text-decoration:none;color:#fff;transition:filter .15s}
@@ -326,7 +326,8 @@ footer .nut{width:100%}footer .nuts{width:100%}}
     var url = hopLe(link, trang);
     if (!url) { if (link) console.warn('link-game.js: link không đúng, nút vẫn để "sắp có":', link); return null; }
     var a = document.createElement('a');
-    a.className = o.className.replace(' cho', '');
+    a.className = o.className;
+    a.classList.remove('cho');
     a.href = url;
     o.querySelector('em').remove();
     while (o.firstChild) a.appendChild(o.firstChild);

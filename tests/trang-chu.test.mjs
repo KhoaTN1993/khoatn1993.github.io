@@ -53,6 +53,38 @@ test('nút chỉ nhận link https đúng trang', () => {
     assert.equal(hopLe(sai, 'crazygames.com'), '', String(sai));
 });
 
+test('có link thì nút "sắp có" đổi thành link bấm được, link sai thì giữ nguyên', () => {
+  const ma = html.match(/function mo\([\s\S]*?\n {2}}\n/)[0];
+  const the = (ten, lop = '') => ({
+    ten, con: [], cha: null,
+    lop: new Set(lop.split(' ').filter(Boolean)),
+    get className() { return [...this.lop].join(' '); },
+    set className(c) { this.lop = new Set(c.split(' ')); },
+    get classList() { return { remove: (c) => this.lop.delete(c) }; },
+    get firstChild() { return this.con[0]; },
+    appendChild(c) { c.cha?.con.splice(c.cha.con.indexOf(c), 1); c.cha = this; this.con.push(c); },
+    querySelector(t) { return this.con.find((c) => c.ten === t); },
+    remove() { this.cha.con.splice(this.cha.con.indexOf(this), 1); },
+    replaceWith(a) { this.thay = a; },
+  });
+  const nut = () => { const o = the('span', 'nut choi cho'); for (const t of ['svg', 'span', 'em']) o.appendChild(the(t)); return o; };
+  const mo = vm.runInNewContext(`${ham}\n(${ma})`, { URL, console: { warn() {} }, document: { createElement: (t) => the(t) } });
+
+  const o = nut();
+  const a = mo(o, 'https://www.crazygames.com/game/x', 'crazygames.com');
+  assert.equal(o.thay, a);
+  assert.equal(a.className, 'nut choi');
+  assert.equal(a.href, 'https://www.crazygames.com/game/x');
+  assert.deepEqual(a.con.map((c) => c.ten), ['svg', 'span']);
+
+  for (const link of ['', 'https://vidu.com/x']) {
+    const p = nut();
+    assert.equal(mo(p, link, 'crazygames.com'), null);
+    assert.equal(p.thay, undefined);
+    assert.equal(p.className, 'nut choi cho');
+  }
+});
+
 test('các trang Google Play và AdMob đang dùng vẫn còn', () => {
   assert.match(doc('app-ads.txt'), /^google\.com, pub-4405569958355308, DIRECT, f08c47fec0942fa0\s*$/);
   for (const t of ['amlich-privacy', 'app', 'dao-den-long', 'dem-ngay-yeu', 'dem-tru-yeu', 'giu-coc', 'gymflow', 'nhac-han-giay-to', 'shipper-oi', 'tiem-may-meo'])
