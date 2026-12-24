@@ -33,7 +33,7 @@ if(l!=='vi'&&l!=='en')l=/^vi/i.test(navigator.language||'vi')?'vi':'en';document
 /* Ban ngày */
 :root{color-scheme:light dark;--troi:#ffc534;--nang:#ffe08a;--ink:#2a1533;--phu:#5d4a66;--he:#d9c7b8;--nhua:#4a3d52;--khu1:#0b7a75;--khu1chu:#fff;--khu2:#ffd9cf;--the:#fffaf1;--vien:#2a1533;--kinh:#5b7f9e;--trong:#4b2f3f;--chan:#2a1533;--do:#d1261f;--xanh:#11683f;--sang:1}
 /* Cùng con phố đó, ban đêm */
-@media(prefers-color-scheme:dark){:root{--troi:#0b3b40;--nang:#f3ead0;--ink:#f6efe6;--phu:#c9bccb;--he:#5a5260;--nhua:#241b2b;--khu1:#06282c;--khu1chu:#f6efe6;--khu2:#3a1f33;--the:#1d2f35;--vien:#0a1416;--kinh:#ffd97a;--trong:#ffb84d;--chan:#160d1c;--do:#d1332b;--xanh:#177a4c;--sang:.74}}
+@media(prefers-color-scheme:dark){:root{--troi:#0b3b40;--nang:#f3ead0;--ink:#f6efe6;--phu:#c9bccb;--he:#5a5260;--nhua:#241b2b;--khu1:#06282c;--khu1chu:#f6efe6;--khu2:#3a1f33;--the:#1d2f35;--vien:#0a1416;--kinh:#ffe694;--trong:#ffb84d;--chan:#160d1c;--do:#d1332b;--xanh:#177a4c;--sang:.8}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
 html[lang=vi] [lang=en],html[lang=en] [lang=vi]{display:none!important}
@@ -66,7 +66,7 @@ h1{font-size:clamp(33px,4.9vw,62px);line-height:1.16;max-width:15em;text-wrap:ba
 .nha:focus-visible{outline-offset:-6px;z-index:3}
 .tang{display:block;width:100%;height:auto;filter:brightness(var(--sang))}
 .bien{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--b);color:#fff}
-.nha .bien{position:relative;height:50px;padding:2px 6px;font-size:clamp(13px,1.08vw,17px);line-height:1.14;border-block:3px solid #0003}
+.nha .bien{position:relative;height:50px;padding:2px 6px;text-wrap:balance;font-size:clamp(13px,1.08vw,17px);line-height:1.14;border-block:3px solid #0003}
 .mai{display:block;height:20px;position:relative;z-index:1;background:repeating-linear-gradient(90deg,var(--b) 0 20px,#fff 20px 40px);--m:radial-gradient(circle at 10px 10px,#000 9.6px,#0000 10px) 0 0/20px 20px,linear-gradient(#000 0 0) 0 0/100% 10px no-repeat;-webkit-mask:var(--m);mask:var(--m);filter:brightness(calc(var(--sang)*.3 + .7))}
 .cua{display:flex;align-items:flex-end;justify-content:center;height:clamp(104px,9vw,138px);margin-top:-10px;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--s) 0 13px,#0000 13px calc(100% - 13px),var(--s) calc(100% - 13px)),repeating-linear-gradient(90deg,#0002 0 3px,#0000 3px 9px),var(--trong)}
 .cua::after{content:"";position:absolute;inset:auto 0 0;height:5px;background:#0004}
@@ -139,6 +139,9 @@ nav{display:none}
 .tiem .nuts,.tiem .nut{width:100%}
 footer .nut{width:100%}footer .nuts{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.duong img{left:18%}}
+/* Trăng: nhỏ hơn mặt trời, và không nằm sau chữ */
+@media(prefers-color-scheme:dark){.hero::before{width:min(24vw,330px);right:9vw;top:14px}}
+@media(prefers-color-scheme:dark) and (max-width:1000px){.hero::before{width:120px;right:18px;top:auto;bottom:400px;z-index:0}}
 </style>
 </head>
 <body>
@@ -190,7 +193,7 @@ footer .nut{width:100%}footer .nuts{width:100%}}
         <div class="loi">
           <p class="loai"><span lang="vi">Hành động, sinh tồn</span><span lang="en">Action, survival</span></p>
           <p><span lang="vi">Vào vai Thánh Gióng, Sơn Tinh, Thủy Tinh và các anh hùng truyền thuyết, đánh lũ yêu quái kéo đến mỗi đêm. 8 chương, nhiều vũ khí và trùm.</span><span lang="en">Play as Thánh Gióng, Sơn Tinh, Thủy Tinh and other legendary heroes, and fight the demons that come every night. 8 chapters, many weapons and bosses.</span></p>
-          <div class="nuts"><a class="nut gp" href="https://play.google.com/store/apps/details?id=com.khoatn.demtruyeu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span></a><span class="nut choi cho" data-choi="dem-tru-yeu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play on the web</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
+          <div class="nuts"><a class="nut gp" href="https://play.google.com/store/apps/details?id=com.khoatn.demtruyeu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span></a><span class="nut choi cho" data-choi="dem-tru-yeu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play online</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
           <a class="rt" href="dem-tru-yeu/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a>
         </div>
       </article>
@@ -202,7 +205,7 @@ footer .nut{width:100%}footer .nuts{width:100%}}
         <div class="loi">
           <p class="loai"><span lang="vi">Thủ thành</span><span lang="en">Tower defense</span></p>
           <p><span lang="vi">Đêm Rằm tháng Tám, cùng cô bé Hạ và đom đóm Lập Lòe thắp đèn dọc đường, chặn quái sương qua bốn vùng đảo để thắp lại ngọn hải đăng.</span><span lang="en">On the Mid-Autumn night, help Hạ and her firefly friend light lanterns along the path, hold back the mist monsters and relight the lighthouse.</span></p>
-          <div class="nuts"><a class="nut gp" href="https://play.google.com/store/apps/details?id=com.khoatn.daodenlong"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span></a><span class="nut choi cho" data-choi="dao-den-long"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play on the web</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
+          <div class="nuts"><a class="nut gp" href="https://play.google.com/store/apps/details?id=com.khoatn.daodenlong"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span></a><span class="nut choi cho" data-choi="dao-den-long"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play online</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
           <a class="rt" href="dao-den-long/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a>
         </div>
       </article>
@@ -214,7 +217,7 @@ footer .nut{width:100%}footer .nuts{width:100%}}
         <div class="loi">
           <p class="loai"><span lang="vi">Lái xe giao đồ ăn</span><span lang="en">Delivery driving</span></p>
           <p><span lang="vi">Lái xe máy lách phố đông, bóp còi, né ổ gà, giao bánh mì với cà phê tới khách trước khi hết giờ. 3 khu phố, 30 màn, 5 chiếc xe.</span><span lang="en">Weave a motorbike through busy streets, honk, dodge potholes and deliver bánh mì and coffee before time runs out. 3 districts, 30 levels, 5 bikes.</span></p>
-          <div class="nuts"><a class="nut gp" href="https://play.google.com/store/apps/details?id=com.khoatn.shipperoi"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span></a><span class="nut choi cho" data-choi="shipper-oi"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play on the web</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
+          <div class="nuts"><a class="nut gp" href="https://play.google.com/store/apps/details?id=com.khoatn.shipperoi"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span></a><span class="nut choi cho" data-choi="shipper-oi"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play online</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
           <a class="rt" href="shipper-oi/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a>
         </div>
       </article>
@@ -226,7 +229,7 @@ footer .nut{width:100%}footer .nuts{width:100%}}
         <div class="loi">
           <p class="loai"><span lang="vi">Mô phỏng, trò chơi nhỏ</span><span lang="en">Simulation, mini games</span></p>
           <p><span lang="vi">Làm thợ phụ cho ông chủ mèo đeo kính: nghe khách dặn, chọn vải, đo, cắt, may, rồi trang trí tiệm đón Tết. Có 10 trò chơi nhỏ.</span><span lang="en">Help a bespectacled cat tailor: listen to customers, pick the fabric, measure, cut and sew, then decorate the shop for Tết. 10 mini games.</span></p>
-          <div class="nuts"><span class="nut gp cho" data-play="tiem-may-meo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span><span class="nut choi cho" data-choi="tiem-may-meo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play on the web</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
+          <div class="nuts"><span class="nut gp cho" data-play="tiem-may-meo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Google Play</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span><span class="nut choi cho" data-choi="tiem-may-meo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg><span lang="vi">Chơi trên web</span><span lang="en">Play online</span> <em><span lang="vi">sắp có</span><span lang="en">coming soon</span></em></span></div>
           <a class="rt" href="tiem-may-meo/"><span lang="vi">Quyền riêng tư</span><span lang="en">Privacy</span></a>
         </div>
       </article>
