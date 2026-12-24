@@ -18,7 +18,7 @@ const ham = html.match(/function hopLe\([\s\S]*?\n {2}}\n/)[0];
 const hopLe = vm.runInNewContext(`(${ham})`, { URL });
 
 test('mọi ảnh, font, trang con mà trang chủ trỏ tới đều có thật', () => {
-  const noiBo = [...lay(/(?:href|src)="([^"]+)"/g), ...lay(/url\(([^)]+)\)/g)]
+  const noiBo = [...lay(/(?:href|src)="([^"]+)"/g), ...lay(/url\(([^)]+)\)/g), ...lay(/content="https:\/\/khoatn1993\.github\.io\/(img[^"]+)"/g)]
     .filter((l) => !/^(https?:|mailto:|#)/.test(l));
   assert.ok(noiBo.length > 40);
   for (const l of noiBo) {
