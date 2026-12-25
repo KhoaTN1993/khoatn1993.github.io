@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const GOC = fileURLToPath(new URL('..', import.meta.url));
 const doc = (f) => readFileSync(GOC + f, 'utf8');
 const MOI = 'https://khoa-apps-studio.pages.dev/';
-const TRANG = ['amlich-privacy', 'app', 'dao-den-long', 'dem-ngay-yeu', 'dem-tru-yeu', 'giu-coc', 'gymflow', 'nhac-han-giay-to', 'shipper-oi', 'tiem-may-meo'].map((t) => `${t}/index.html`);
+const TRANG = ['amlich-privacy', 'app', 'dao-den-long', 'dem-ngay-yeu', 'dem-tru-yeu', 'giu-coc', 'gymflow', 'nhac-han-giay-to', 'nihongo-han-viet', 'shipper-oi', 'tiem-may-meo'].map((t) => `${t}/index.html`);
 
 test('trang chủ giới thiệu ngắn, có link sang trang mới và không tự chuyển đi', () => {
   const h = doc('index.html');
