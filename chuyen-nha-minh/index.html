@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chuyện Nhà Mình – Chính sách quyền riêng tư / Privacy Policy</title>
+<style>
+  :root { --ground:#FBF7F2; --ink:#1F1A17; --muted:#6B625C; --accent:#C2185B; --line:#E4D9D0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ground:#17120F; --ink:#F1E8E2; --muted:#B8ADA6; --accent:#FFB1C8; --line:#3A302B; }
+  }
+  body { margin:0; background:var(--ground); color:var(--ink);
+         font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  h1 { font-size:1.75rem; line-height:1.25; margin:0 0 .25rem; color:var(--accent); }
+  h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
+  p, li { color:var(--ink); }
+  .meta { color:var(--muted); margin:0 0 1.5rem; }
+  nav a { color:var(--accent); margin-right:1rem; }
+  hr { border:0; border-top:1px solid var(--line); margin:3rem 0; }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .5rem .5rem 0; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#vi">Tiếng Việt</a><a href="#en">English</a></nav>
+
+<section id="vi" lang="vi">
+<h1>Chính sách quyền riêng tư</h1>
+<p class="meta">Ứng dụng Chuyện Nhà Mình · Hiệu lực từ ngày 24 tháng 12 năm 2026</p>
+
+<p>Chuyện Nhà Mình giúp gia đình thu lại giọng ông bà, cha mẹ kể chuyện. Bản ghi âm chỉ nằm trên điện thoại của
+bạn. Nếu bạn tự chọn đăng nhập Google để sao lưu, tên và năm sinh người kể, câu hỏi và lời kể đã gõ được lưu trong
+bản sao lưu của riêng tài khoản bạn. Khi bạn bấm "Chuyển giọng thành chữ", bản ghi âm đó được gửi tạm lên máy chủ
+để đọc thành chữ rồi bỏ đi, không lưu lại. Chúng tôi không nghe, không xem và không bán dữ liệu đó. App không có
+quảng cáo.</p>
+
+<h2>Dữ liệu nằm trên máy bạn</h2>
+<ul>
+  <li>Bản ghi âm được lưu trong bộ nhớ riêng của app trên điện thoại, không tải lên để lưu trên mạng.</li>
+  <li>Tên người kể, năm sinh, lời kể, năm xảy ra chuyện, câu hỏi tự viết và cài đặt cũng chỉ lưu trên máy.</li>
+  <li>Khi <em>bạn</em> bấm chia sẻ một câu chuyện hay xuất sách PDF, file đi tới ứng dụng bạn chọn qua bảng chia
+    sẻ của điện thoại. Từ đó, việc giữ file do ứng dụng nhận và người nhận quyết định. Chúng tôi không nhận bản nào.</li>
+  <li>Gỡ app hoặc xóa dữ liệu app sẽ xóa toàn bộ dữ liệu này, kể cả bản ghi âm.</li>
+</ul>
+
+<h2>Sao lưu bằng tài khoản Google (không bắt buộc)</h2>
+<ul>
+  <li>Không đăng nhập thì app vẫn dùng được đầy đủ, mọi thứ chỉ nằm trên máy.</li>
+  <li>Khi bạn đăng nhập, app nhận email và tên tài khoản Google của bạn qua Firebase Authentication, và lưu tên,
+    quan hệ, năm sinh người kể, câu hỏi, lời kể đã gõ, năm xảy ra chuyện vào Cloud Firestore (máy chủ của Google).
+    Bản ghi âm chưa được sao lưu.</li>
+  <li>Bản sao lưu chỉ tài khoản của bạn đọc và ghi được. Chúng tôi không dùng nó vào việc gì khác ngoài khôi phục
+    cho chính bạn.</li>
+</ul>
+
+<h2 id="chuyen-thanh-chu">Chuyển giọng thành chữ (không bắt buộc, cần đăng nhập)</h2>
+<ul>
+  <li>Chỉ khi bạn bấm "Chuyển giọng thành chữ" trên một câu chuyện, app gửi bản ghi âm của câu chuyện đó, câu hỏi
+    và mã đăng nhập Google của bạn tới máy chủ của nhà phát triển, chạy trên Cloudflare Workers.</li>
+  <li>Máy chủ nhờ Cloudflare Workers AI (mô hình Whisper) đọc thành chữ và trả chữ về ngay. Bản ghi âm và chữ không
+    được lưu trên máy chủ, không ghi vào nhật ký, không dùng vào việc khác.</li>
+  <li>Máy chủ chỉ giữ mã tài khoản (không phải tên hay email) kèm số byte bạn đã gửi mỗi ngày, để chia đều phần
+    dùng miễn phí. Số đếm này tự xóa sau 7 ngày, và xóa ngay khi bạn xóa tài khoản.</li>
+</ul>
+
+<h2 id="xoa-tai-khoan">Xóa tài khoản và bản sao lưu</h2>
+<ul>
+  <li>Trong app: Cài đặt &gt; Sao lưu bằng Google &gt; menu &gt; Xóa tài khoản và bản sao lưu. App xóa ngay mọi thứ
+    trong bản sao lưu và tài khoản đăng nhập. Những gì trên máy vẫn giữ nguyên.</li>
+  <li>Không còn app: gửi email tới địa chỉ nhà phát triển ghi trên trang Chuyện Nhà Mình trong Google Play, từ chính
+    địa chỉ Gmail đã đăng nhập, với tiêu đề "Xóa tài khoản". Chúng tôi xóa trong vòng 30 ngày và trả lời khi xong.</li>
+</ul>
+
+<h2>Dịch vụ bên thứ ba</h2>
+<p>App dùng một số dịch vụ của Google. Các dịch vụ này có thể nhận dữ liệu kỹ thuật từ thiết bị của bạn theo
+chính sách của Google:</p>
+<table>
+  <tr><th>Dịch vụ</th><th>Dùng để</th><th>Dữ liệu</th></tr>
+  <tr><td>Firebase Authentication, Cloud Firestore</td><td>Đăng nhập Google và sao lưu, khi bạn chọn</td>
+      <td>Email, tên tài khoản, và dữ liệu sao lưu nêu ở trên.</td></tr>
+  <tr><td>Cloudflare Workers, Workers AI</td><td>Chuyển giọng thành chữ, khi bạn bấm</td>
+      <td>Bản ghi âm được chọn, câu hỏi và mã đăng nhập; không lưu lại. Số byte gửi mỗi ngày theo mã tài khoản.
+      Chính sách của Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Biết khi app bị lỗi để sửa</td>
+      <td>Báo cáo lỗi: dòng máy, phiên bản Android, phiên bản app, vết lỗi. Không chứa giọng kể, tên hay lời kể của bạn.</td></tr>
+  <tr><td>Firebase Cloud Messaging</td><td>Gửi thông báo từ nhà phát triển</td>
+      <td>Mã thông báo của thiết bị.</td></tr>
+  <tr><td>Google Play Billing</td><td>Mua gói Premium</td>
+      <td>Giao dịch do Google Play xử lý. Chúng tôi không nhận thông tin thanh toán của bạn.</td></tr>
+</table>
+<p>Chính sách của Google:
+<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<h2>Quyền của app</h2>
+<ul>
+  <li><strong>Micro:</strong> chỉ để thu giọng kể khi bạn bấm thu. App không nghe khi bạn không thu.</li>
+  <li><strong>Thông báo, chạy khi khởi động máy:</strong> để nhắc kể chuyện vào tối Chủ nhật nếu bạn bật,
+    và giữ lời nhắc sau khi máy khởi động lại.</li>
+  <li><strong>Internet:</strong> cho sao lưu và chuyển giọng thành chữ khi bạn đăng nhập, báo lỗi, thông báo và
+    mua Premium.</li>
+</ul>
+
+<h2>Người kể chuyện</h2>
+<p>Giọng kể là của ông bà, cha mẹ bạn. Hãy hỏi người kể trước khi thu, và trước khi gửi câu chuyện của họ
+cho người khác.</p>
+
+<h2>Trẻ em</h2>
+<p>App không dành riêng cho trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
+
+<h2>Quyền của bạn</h2>
+<p>Theo Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, bạn có quyền được biết, đồng ý, rút lại đồng ý và
+xóa dữ liệu. Bạn có thể xóa dữ liệu trên máy bất cứ lúc nào bằng cách xóa câu chuyện, xóa người kể, xóa dữ liệu
+app hoặc gỡ app, và xóa bản sao lưu như ở mục Xóa tài khoản.</p>
+
+<h2>Thay đổi</h2>
+<p>Khi app có thêm tính năng sao lưu bản ghi âm, hay đổi cách chuyển giọng thành chữ, chúng tôi sẽ cập nhật trang
+này và ngày hiệu lực ở đầu trang trước khi phát hành bản đó.</p>
+
+<h2>Liên hệ</h2>
+<p>Gửi câu hỏi tới email nhà phát triển ghi trên trang Chuyện Nhà Mình trong Google Play.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Chuyện Nhà Mình (Family Stories) app · Effective December 24, 2026</p>
+
+<p>Chuyện Nhà Mình helps families record their grandparents and parents telling their stories. Recordings stay
+on your phone. If you choose to sign in with Google for backup, storytellers' names and birth years, questions and
+the story text you typed are kept in your account's own backup. When you tap "Turn voice into text", that recording is
+sent to our server to be read into text and then dropped, not kept. We do not listen to, read or sell any of it. The
+app has no ads.</p>
+
+<h2>Data on your device</h2>
+<ul>
+  <li>Recordings are stored in the app's private storage on your phone and are never uploaded to be kept online.</li>
+  <li>Storytellers' names, birth years, story text, the year a story happened, your own questions and settings
+    also stay on the device.</li>
+  <li>When <em>you</em> share a story or export the PDF book, the file goes to the app you pick through your phone's
+    share sheet. From then on, that app and the people you send it to decide what happens to it. We never receive a copy.</li>
+  <li>Uninstalling the app or clearing its data deletes all of it, recordings included.</li>
+</ul>
+
+<h2>Backup with a Google account (optional)</h2>
+<ul>
+  <li>Without signing in, the whole app works and everything stays on the device.</li>
+  <li>When you sign in, the app receives your Google email and name through Firebase Authentication, and keeps
+    storytellers' names, relations and birth years, questions, the story text you typed and the year it happened in
+    Cloud Firestore (Google's servers). Recordings are not backed up yet.</li>
+  <li>Only your account can read or write its backup. We use it for nothing but restoring it for you.</li>
+</ul>
+
+<h2 id="speech-to-text">Turning voice into text (optional, needs sign-in)</h2>
+<ul>
+  <li>Only when you tap "Turn voice into text" on a story, the app sends that story's recording, its question and
+    your Google sign-in token to the developer's server, which runs on Cloudflare Workers.</li>
+  <li>The server has Cloudflare Workers AI (the Whisper model) read it into text and sends the text straight back. The
+    recording and text are not stored on the server, not logged and not used for anything else.</li>
+  <li>The server keeps only your account ID (not your name or email) with how many bytes you sent each day, to share
+    out the free daily allowance. These counts delete themselves after 7 days, and at once when you delete your account.</li>
+</ul>
+
+<h2 id="delete-account">Deleting your account and backup</h2>
+<ul>
+  <li>In the app: Settings &gt; Back up with Google &gt; menu &gt; Delete account and backup. The app deletes
+    everything in the backup and the sign-in account at once. What is on the phone stays.</li>
+  <li>Without the app: email the developer address on the Chuyện Nhà Mình page in Google Play, from the Gmail
+    address you signed in with, with the subject "Delete account". We delete within 30 days and reply when done.</li>
+</ul>
+
+<h2>Third-party services</h2>
+<p>The app uses some Google services, which may receive technical data from your device under Google's policies:</p>
+<table>
+  <tr><th>Service</th><th>Used for</th><th>Data</th></tr>
+  <tr><td>Firebase Authentication, Cloud Firestore</td><td>Google sign-in and backup, when you choose it</td>
+      <td>Email, account name, and the backup data listed above.</td></tr>
+  <tr><td>Cloudflare Workers, Workers AI</td><td>Turning voice into text, when you tap it</td>
+      <td>The chosen recording, its question and the sign-in token; not kept. Bytes sent each day per account ID.
+      Cloudflare's policy: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Knowing when the app crashes, to fix it</td>
+      <td>Crash reports: device model, Android version, app version, stack trace. Never your recordings, names or stories.</td></tr>
+  <tr><td>Firebase Cloud Messaging</td><td>Notifications from the developer</td>
+      <td>A device notification token.</td></tr>
+  <tr><td>Google Play Billing</td><td>Buying Premium</td>
+      <td>Google Play handles the purchase. We never receive your payment details.</td></tr>
+</table>
+<p>Google's policies:
+<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Microphone:</strong> only to record a story when you tap record. The app does not listen otherwise.</li>
+  <li><strong>Notifications, run at startup:</strong> for the Sunday evening reminder if you turn it on, and to
+    keep it after the phone restarts.</li>
+  <li><strong>Internet:</strong> for backup and speech-to-text when signed in, crash reports, notifications and
+    buying Premium.</li>
+</ul>
+
+<h2>Storytellers</h2>
+<p>The voices belong to your grandparents and parents. Please ask them before you record, and before you share
+their stories with anyone else.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+
+<h2>Your rights</h2>
+<p>You can delete the data on your device at any time by deleting stories or storytellers, clearing the app's
+data or uninstalling the app, and delete the backup as described under Deleting your account.</p>
+
+<h2>Changes</h2>
+<p>If the app adds backup of recordings, or changes how speech-to-text works, we will update this page and its
+effective date before releasing that version.</p>
+
+<h2>Contact</h2>
+<p>Write to the developer email listed on the Chuyện Nhà Mình page in Google Play.</p>
+</section>
+</main>
+</body>
+</html>
